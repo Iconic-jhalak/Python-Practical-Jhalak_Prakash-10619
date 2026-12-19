@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Report threshold="75">
+  <Summary>
+    <mean>79.6</mean>
+    <min>65.0</min>
+    <max>95.0</max>
+  </Summary>
+  <FilteredRecords>
+    <Student id="S01">
+      <Name>Aarav</Name>
+      <Branch>CSE</Branch>
+      <Score>88.0</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="S03">
+      <Name>Rohan</Name>
+      <Branch>CSE</Branch>
+      <Score>92.0</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="S05">
+      <Name>Kabir</Name>
+      <Branch>ECE</Branch>
+      <Score>81.0</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="S06">
+      <Name>Ananya</Name>
+      <Branch>CSE</Branch>
+      <Score>79.0</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="S08">
+      <Name>Sana</Name>
+      <Branch>ECE</Branch>
+      <Score>95.0</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="S10">
+      <Name>Nisha</Name>
+      <Branch>ME</Branch>
+      <Score>84.0</Score>
+      <Status>Active</Status>
+    </Student>
+  </FilteredRecords>
+</Report>

@@ -1,0 +1,57 @@
+{
+    "summary": {
+        "mean": 79.6,
+        "min": 65.0,
+        "max": 95.0,
+        "count_per_group": {
+            "CSE": 4,
+            "ECE": 3,
+            "ME": 3
+        }
+    },
+    "threshold": 75,
+    "filtered_records": [
+        {
+            "ID": "S01",
+            "Name": "Aarav",
+            "Branch": "CSE",
+            "Score": 88.0,
+            "Status": "Active"
+        },
+        {
+            "ID": "S03",
+            "Name": "Rohan",
+            "Branch": "CSE",
+            "Score": 92.0,
+            "Status": "Active"
+        },
+        {
+            "ID": "S05",
+            "Name": "Kabir",
+            "Branch": "ECE",
+            "Score": 81.0,
+            "Status": "Active"
+        },
+        {
+            "ID": "S06",
+            "Name": "Ananya",
+            "Branch": "CSE",
+            "Score": 79.0,
+            "Status": "Active"
+        },
+        {
+            "ID": "S08",
+            "Name": "Sana",
+            "Branch": "ECE",
+            "Score": 95.0,
+            "Status": "Active"
+        },
+        {
+            "ID": "S10",
+            "Name": "Nisha",
+            "Branch": "ME",
+            "Score": 84.0,
+            "Status": "Active"
+        }
+    ]
+}
